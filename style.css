@@ -64,4 +64,19 @@ table{
     border-style: solid;
     outline: solid green 5px ;
 }
-
+.button{
+    background-color: red;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.button:hover{
+    background-color: black;
+    color: green;
+}
