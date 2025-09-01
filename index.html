@@ -60,5 +60,34 @@
         <br>
         <h1> Link Button</h1>
         <a href="#" class="button"> Click Me </a>
-
+        <br>
+        <h2>
+            Responsive Images
+        </h2>
+        <div class="Image-box" id="img1">Box 1<br> 
+            <img src="/img_5terre.jpg" alt="Forest" style="width: 100%;">
+            <button oneclick="removeElement()">Remove</button>
+            </div>
+            <div class="Image-box" id="img2">Box 2<br>
+            <img src="/img_forest.jpg" alt="Forest" style="width: 100%;">
+            <button oneclick="ChangeVisibility()">Hide</button>
+            </div>
+            <div class="Image-box" id="img3">Box3<br>
+                <img src="/img_lights.jpg" alt="Lights" style="width: 100%;">
+                <button oneclick="resetElement()">Reset</button>
+                </div>
+<script>
+    function removeElement(){
+        document.getElementById("img1").style.visibility="hidden";
+    }
+    function ChangeVisibility(){
+        document.getElementById("img2").style.display="none";
+    }
+    function resetElement(){
+  document.getElementById("img1").style.display = "block";
+  document.getElementById("img2").style.visibility = "visible";
+        
+    }
+    </script>
+</body>
 </html>

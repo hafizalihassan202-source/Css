@@ -17,6 +17,7 @@ p{
 }
 
 
+
 table tr{
     border-bottom: 1px solid black;
     
@@ -79,4 +80,12 @@ table{
 .button:hover{
     background-color: black;
     color: green;
+}
+.Image-box{
+    float: left;
+    text-align: center;
+    width: 120px;
+    border: solid grey 2px;
+    margin: 4px;
+    padding: 6px;
 }
